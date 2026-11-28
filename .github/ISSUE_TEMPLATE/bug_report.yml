@@ -1,0 +1,33 @@
+name: Bug report
+description: Something isn't working
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you expect, and what did you see instead?
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      placeholder: Windows 11 23H2
+    validations:
+      required: true
+  - type: input
+    id: player
+    attributes:
+      label: Music player
+      placeholder: Spotify desktop, Spotify in Chrome, ...
+  - type: input
+    id: song
+    attributes:
+      label: Song (for lyric problems)
+      placeholder: Title, Artist
+  - type: input
+    id: version
+    attributes:
+      label: Lumina version
+      placeholder: 0.1.0
