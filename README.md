@@ -107,4 +107,4 @@ Found a bug or have an idea? [Open an issue](../../issues/new/choose). For lyric
 
 ## License
 
-Lumina is free to use for personal, non-commercial purposes. The source code is not public. See [LICENSE](LICENSE) for the full terms.
+Lumina is free to use for personal, non-commercial/commercial purposes. The source code is not public. See [LICENSE](LICENSE) for the full terms.
